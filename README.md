@@ -1,12 +1,14 @@
-
 <div align="center">
 
-# 👋 Hola, soy Nelson Duarte
+# Nelson Duarte
 
-### 💻 Desarrollador de Software
-**TypeScript · Python · JavaScript · Three.js**
+### Software Developer | Interactive 3D Solutions
 
-*Tecnología aplicada al transporte y a soluciones empresariales*
+**Three.js · JavaScript · TypeScript · Python · Blender**
+
+Desarrollo de software, visualización 3D y tecnología aplicada a proyectos empresariales.
+
+📍 Bogotá, Colombia
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nelson-duarte-90021034/)
 
@@ -14,105 +16,100 @@
 
 ---
 
-## 👨‍💻 Sobre mí
+## NEDUTEZ | Interactive 3D Solutions
 
-Soy desarrollador de software y estudiante de Ingeniería de Software en el Politécnico Grancolombiano.
+Desarrollo de experiencias digitales interactivas que permiten explorar productos, espacios e infraestructuras en entornos tridimensionales.
 
-Mi trayectoria combina la experiencia profesional en operaciones de transporte masivo con el desarrollo de proyectos tecnológicos independientes.
+**Áreas de aplicación:**
 
-Me interesa construir aplicaciones que respondan a problemas reales, integrando programación, gestión de procesos y conocimientos operativos.
+- Arquitectura y urbanismo.
+- Transporte, movilidad y aeronáutica.
+- Estadios, eventos y selección de asientos.
+- Maquinaria e infraestructura.
+- Automatización y soluciones empresariales.
 
-Actualmente desarrollo proyectos vinculados a **NEDUTEZ**, fortaleciendo mis conocimientos en arquitectura de aplicaciones, desarrollo web y soluciones digitales.
+## ✈️ Proyecto destacado — A380 Interactive Experience
+
+https://github.com/user-attachments/assets/c02415dd-4e11-4776-83c3-b1cd4c27829d
+
+Demostración de un visor 3D interactivo orientado a la visualización de aeronaves y experiencias previas a la compra de tiquetes.
+
+- Recorridos virtuales 360°.
+- Exploración interior y exterior.
+- Visualización desde el asiento.
+- Animaciones de montaje.
+- Iluminación interactiva.
+- Navegación por diferentes cabinas.
+
+[Explorar proyecto NEDUTEZ A380](https://github.com/duartenelson08-ship-it/NEDUTEZ-A380-Showcase)
+
+*Modelo independiente, no oficial ni afiliado a Airbus. Configuración ilustrativa.*
 
 ---
 
-## 🛠️ Tecnologías y herramientas
+## Otros proyectos
 
-| Área | Herramientas |
-|---|---|
-| Lenguajes | TypeScript, Python, JavaScript |
-| Desarrollo web | HTML, CSS |
-| Visualización 3D | Three.js |
-| Modelado 3D | Blender |
-| Control de versiones | Git, GitHub |
+### Bus biarticulado 3D interactivo
 
----
-
-## 🚀 Proyectos destacados
-
-### 🚌 Bus biarticulado 3D interactivo
-
-Proyecto de modelado y visualización tridimensional aplicado al transporte masivo.
-
-**Características del prototipo:**
-- Modelo de vehículo biarticulado con tres cuerpos.
-- Representación de articulaciones e interior.
-- Exploración desde diferentes perspectivas.
-- Controles de visualización interactivos.
-- Secuencias operativas ilustrativas.
+Modelado y visualización tridimensional aplicada al transporte masivo, con representación de articulaciones, interiores, perspectivas y secuencias operativas.
 
 **Tecnologías:** Blender, JavaScript y Three.js.
 
-**Estado:** Prototipo de desarrollo y aprendizaje.
+### CashResolveAI
 
-### 💼 CashResolveAI
+Solución de software en desarrollo para la gestión de cartera, seguimiento de compromisos de pago y automatización de procesos de cobranza empresarial.
 
-Proyecto independiente de software orientado a la gestión de cartera y procesos de cobranza empresarial.
+**Tecnología:** TypeScript.
 
-**Objetivos del proyecto:**
-- Facilitar la gestión de cuentas por cobrar.
-- Mejorar el seguimiento de compromisos de pago.
-- Explorar la automatización de procesos.
-- Desarrollar una solución empresarial modular.
+### NEXUS
 
-**Tecnología principal:** TypeScript.
+Proyecto independiente de desarrollo con Python.
 
-**Estado:** En desarrollo.
+**Estado:** Repositorio privado, documentación técnica en preparación.
 
-### 🐍 NEXUS
+### SIOP-TM
 
-Proyecto de desarrollo basado en Python.
+Solución tecnológica relacionada con la gestión de operaciones y eventos del transporte masivo.
 
-**Estado:** Repositorio privado. Documentación técnica en preparación.
-
-### 🚍 SIOP-TM
-
-Proyecto tecnológico relacionado con la gestión de operaciones y eventos del transporte masivo.
-
-**Tecnología principal:** TypeScript.
-
+**Tecnología:** TypeScript.  
 **Estado:** Repositorio privado.
 
 ---
 
-## 🎯 Mi enfoque profesional
+## Tecnologías y herramientas
 
-Creo en el desarrollo de software como una herramienta para transformar necesidades operativas y empresariales en soluciones tecnológicas.
-
-Mis principales áreas de interés son:
-
-- Desarrollo de aplicaciones empresariales.
-- Tecnología aplicada al transporte.
-- Automatización de procesos.
-- Modelado y visualización 3D.
-- Ingeniería de software.
+| Área | Tecnologías |
+|---|---|
+| Desarrollo de software | Python, TypeScript, JavaScript |
+| Desarrollo web | HTML, CSS |
+| Visualización interactiva | Three.js |
+| Modelado y renderizado 3D | Blender |
+| Control de versiones | Git, GitHub |
 
 ---
 
-## 📫 Conectemos
+## Sobre mí
 
-Estoy interesado en compartir conocimientos, colaborar en proyectos tecnológicos y continuar creciendo profesionalmente.
+Soy desarrollador de software y estudiante de Ingeniería de Software en el Politécnico Grancolombiano.
 
-**LinkedIn:** [Nelson Duarte](https://www.linkedin.com/in/nelson-duarte-90021034/)
+Combino mi experiencia profesional en operaciones de transporte masivo con el desarrollo de soluciones tecnológicas y visualización tridimensional.
 
-**GitHub:** [duartenelson08-ship-it](https://github.com/duartenelson08-ship-it)
+Mi objetivo es transformar necesidades operativas y comerciales en aplicaciones digitales funcionales.
+
+---
+
+## Oportunidades y colaboración
+
+Disponible para oportunidades laborales, desarrollo de proyectos personalizados, colaboraciones tecnológicas y demostraciones privadas.
+
+**Contacto profesional:** [Nelson Duarte — LinkedIn](https://www.linkedin.com/in/nelson-duarte-90021034/)
 
 ---
 
 <div align="center">
 
-**Nelson Duarte | Desarrollo de Software | NEDUTEZ**
+**NEDUTEZ**
 
-*Del conocimiento operativo a la construcción de soluciones digitales.*
+*Software · 3D · Interactive Experiences*
 
 </div>
