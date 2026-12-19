@@ -16,6 +16,25 @@ Desarrollo de software, visualización 3D y tecnología aplicada a proyectos emp
 
 ---
 
+### 🏙️ NEDUTEZ ONE | Interactive 3D Architecture
+
+Visor arquitectónico interactivo que integra desarrollo de software,
+modelado tridimensional y renderizado en tiempo real.
+
+- Simulación constructiva 4D.
+- Visualización estructural mediante rayos X.
+- Cortes arquitectónicos interactivos.
+- Exploración de interiores y exteriores.
+- Control de cámaras e iluminación.
+
+**Tecnologías:** Blender · GLB · HTML · JavaScript · Three.js · WebGL.
+
+[▶️ Ver demostración completa](https://github.com/duartenelson08-ship-it/NEDUTEZ-ONE-Showcase/releases)
+
+[📂 Ver proyecto](https://github.com/duartenelson08-ship-it/NEDUTEZ-ONE-Showcase)
+
+---
+
 ## NEDUTEZ | Interactive 3D Solutions
 
 Desarrollo de experiencias digitales interactivas que permiten explorar productos, espacios e infraestructuras en entornos tridimensionales.
