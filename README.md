@@ -29,6 +29,10 @@ modelado tridimensional y renderizado en tiempo real.
 
 **Tecnologías:** Blender · GLB · HTML · JavaScript · Three.js · WebGL.
 
+
+https://github.com/user-attachments/assets/5961c92d-8e2c-4e80-95e2-66793b43ed87
+
+
 [▶️ Ver demostración completa](https://github.com/duartenelson08-ship-it/NEDUTEZ-ONE-Showcase/releases)
 
 [📂 Ver proyecto](https://github.com/duartenelson08-ship-it/NEDUTEZ-ONE-Showcase)
